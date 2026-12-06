@@ -1,0 +1,15 @@
+# Datos financieros y exportaciones
+*.json
+*.csv
+datos/
+respaldos/
+exportaciones/
+
+# Archivos locales
+.env
+.env.*
+.vscode/
+node_modules/
+*.zip
+Thumbs.db
+.DS_Store
