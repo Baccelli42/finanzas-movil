@@ -1,0 +1,55 @@
+{
+  "app": "finanzas-pareja-mobile-config",
+  "version": 1,
+  "categorias": [
+    {
+      "nombre": "Supermercado",
+      "emoji": "🛒"
+    },
+    {
+      "nombre": "Comida y delivery",
+      "emoji": "🍔"
+    },
+    {
+      "nombre": "Salir de fiesta",
+      "emoji": "🎉"
+    },
+    {
+      "nombre": "Teslita",
+      "emoji": "🐱"
+    },
+    {
+      "nombre": "Entretención",
+      "emoji": "🎬"
+    },
+    {
+      "nombre": "Salud y farmacia",
+      "emoji": "💊"
+    },
+    {
+      "nombre": "Ropa",
+      "emoji": "👕"
+    },
+    {
+      "nombre": "Hogar",
+      "emoji": "🏠"
+    },
+    {
+      "nombre": "Transporte y bencina",
+      "emoji": "🚗"
+    },
+    {
+      "nombre": "Regalos",
+      "emoji": "🎁"
+    },
+    {
+      "nombre": "Cuidado personal",
+      "emoji": "💇"
+    },
+    {
+      "nombre": "Otros",
+      "emoji": "📦"
+    }
+  ],
+  "productos": []
+}
