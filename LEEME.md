@@ -1,3 +1,7 @@
+# Actualización 1.5.0
+
+Consulta `ACTUALIZACION-1.5.0.md` para actualizar y elegir los temas. Compatible con Central 3.4.2.
+
 # Nuestras finanzas móvil — PWA 1.2.0
 
 Aplicación web estática para registrar gastos diarios. Compatible con el formato móvil v1 de Nuestras Finanzas escritorio 3.1.1. No contiene registros financieros ni nombres personales reales. No necesita Node, una base de datos remota ni una cuenta de Apple Developer.
@@ -56,3 +60,6 @@ Para publicar futuras actualizaciones, modifica los archivos y cambia el identif
 Se consulta el archivo al iniciar, al volver al primer plano (intervalo mínimo de 30 segundos) y al recuperar conexión. La consulta manual no tiene ese intervalo. Se conserva la última configuración válida en IndexedDB si no hay conexión o si el archivo es inválido. El archivo remoto es una capa de catálogo separada: tiene prioridad de nombre e icono, se combina con las categorías y productos locales, y no altera movimientos, identidad ni tema. Quitar un elemento publicado no lo borra del historial local, ni de un catálogo privado anterior. Una categoría seleccionada en un formulario abierto se conserva para no perder la compra. Cambios de nombre que no coincidan por normalización no se fusionan automáticamente. Los gastos siguen exportándose por WhatsApp.
 
 Pruebas de esta actualización: comprobación de sintaxis y lógica con Node, solicitudes simuladas y almacenamiento simulado. No se ha probado en iPhone ni en el GitHub Pages real.
+
+## Tarjetas de crédito (1.4.0)
+Consulta `ACTUALIZACION-1.4.0.md` para actualizar sin borrar datos y usar el interruptor de crédito opcional.
